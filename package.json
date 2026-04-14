@@ -1,0 +1,19 @@
+{
+  "name": "klawagent-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for interacting with KlawAgent securely",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.17",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
